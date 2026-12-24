@@ -1,10 +1,10 @@
-# 👋 Hi, I'm Yousef Mohsen
+# 👋 Hi, I'm Youssef Mohsen
 
 ### 💻 Software Engineering Student | Computer Science & AI
 
 Welcome to my GitHub profile!
 
-I'm Yousef Mohsen, a student at the Faculty of Computers and Artificial Intelligence.
+I'm Youssef Mohsen, a student at the Faculty of Computers and Artificial Intelligence.
 
 I'm passionate about programming, problem-solving, and exploring new technologies. I enjoy building projects, learning different programming languages, and continuously improving my technical skills.
 
@@ -36,13 +36,6 @@ I'm currently exploring different areas of software development while building a
 
 ---
 
-### 📫 تواصل معايا
-
-- 💬 Telegram: [@yousef_mohsen_cs](https://t.me/yousef_mohsen_cs)
-- 📩 Email: [youssefmohsense@gmail.com](mailto:youssefmohsense@gmail.com)
-
----
-
 ### 📊 GitHub Statistics
 
 <p align="center">
@@ -65,6 +58,12 @@ I'm currently exploring different areas of software development while building a
 <p align="center">
   <a href="https://www.linkedin.com/in/yousef-mohsen-70ba27439/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://t.me/yousef_mohsen_cs">
+    <img src="https://img.shields.io/badge/Telegram-Message-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" />
+  </a>
+  <a href="mailto:youssefmohsense@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
 
