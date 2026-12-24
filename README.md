@@ -1,29 +1,71 @@
-# Hi, I'm Yousef Mohsen 👋
+# 👋 Hi, I'm Yousef Mohsen
 
-**Computer Science & AI Student | Aspiring Software Engineer**
+### 💻 Software Engineering Student | Computer Science & AI
 
-I'm a first-year student at the Faculty of Computers and Artificial Intelligence.
-I'm building a strong foundation in computer science through practical projects,
-and exploring different fields before choosing my specialization.
+Welcome to my GitHub profile!
 
-## 🚀 Projects
+I'm Yousef Mohsen, a student at the Faculty of Computers and Artificial Intelligence.
 
-### MOVIEX
-A movie browsing website built with HTML and CSS.
-[View code](PUT_PROJECT_LINK_HERE)
+I'm passionate about programming, problem-solving, and exploring new technologies. I enjoy building projects, learning different programming languages, and continuously improving my technical skills.
 
-## 🛠️ Languages & Technologies
-
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-68217A?style=for-the-badge&logo=csharp&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge)
-
-## 🌐 Connect With Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yousef-mohsen-70ba27439/)
+I'm currently exploring different areas of software development while building a strong foundation in computer science.
 
 ---
-*Building my future, one line of code at a time.*
+
+### 🚀 About Me
+
+- 🎓 Student at the Faculty of Computers and Artificial Intelligence.
+- 💻 Interested in Software Engineering and Programming.
+- 🌱 Continuously learning and exploring new technologies.
+- 🧠 Interested in problem-solving and software development.
+- 🎯 Focused on improving my skills through practical projects.
+- 🔍 Exploring different technology fields before choosing my specialization.
+
+---
+
+### 🛠️ Languages & Technologies
+
+<p align="left">
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
+  <img src="https://img.shields.io/badge/C%23-68217A?style=for-the-badge&logo=csharp&logoColor=white" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+</p>
+
+---
+
+### 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=youssef-mohsen-cs&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=youssef-mohsen-cs&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+</p>
+
+---
+
+### 🔥 GitHub Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=youssef-mohsen-cs&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+### 🌐 Connect With Me
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/yousef-mohsen-70ba27439/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <i>Building my future, one line of code at a time.</i>
+</p>
+
+<p align="center">
+  ⭐ Thanks for visiting my profile!
+</p>
 
