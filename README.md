@@ -1,11 +1,10 @@
-```html
 # 👋 Hi, I'm Yousef Mohsen
 
 ### 💻 Software Engineering Student | Computer Science & AI
 
 Welcome to my GitHub profile!
 
-I'm Yousef Mohsen, a Software Engineering student at the Faculty of Computers and Artificial Intelligence.
+I'm Yousef Mohsen, a student at the Faculty of Computers and Artificial Intelligence.
 
 I'm passionate about programming, problem-solving, and exploring new technologies. I enjoy building projects, learning different programming languages, and continuously improving my technical skills.
 
@@ -56,18 +55,17 @@ I'm currently exploring different areas of software development while building a
 
 <p align="center">
   <a href="https://www.linkedin.com/in/yousef-mohsen-70ba27439/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
 </p>
 
 ---
 
 <p align="center">
-  <i>"Great things are built one line of code at a time."</i>
+  <i>Building my future, one line of code at a time.</i>
 </p>
 
 <p align="center">
   ⭐ Thanks for visiting my profile!
 </p>
-```
 
